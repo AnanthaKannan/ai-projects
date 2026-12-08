@@ -5,6 +5,7 @@ source chatbot_env/bin/activate
 python --version
 
 
+python -m pip install numpy
 pip install -r requirements.txt
 
 cp .env.example .env
@@ -42,5 +43,3 @@ You learn: tool calling, the agent loop and planning. This is the "engine become
 Put one of these behind a Node/Express endpoint and call it from React Native.
 
 If you want to learn faster, build everything as one personal assistant app that grows with each step, instead of five separate projects. It also gives you a portfolio piece.
-
-Before project 1, one question: what would you find fun to build? For example, something for your kids' learning tools, notes, finance, or a study helper. If the projects are about something you care about, you'll finish them. If you have no preference, I'll pick a default and we can start step 1 right now with the code.
