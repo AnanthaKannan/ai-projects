@@ -1,0 +1,21 @@
+Artificial intelligence (AI) is technology that lets computers and machines perform tasks that normally require human intelligence, such as learning from data, recognizing patterns, understanding language, and making decisions. Instead of following only rigid, step-by-step instructions, modern AI systems spot patterns in data and improve their outputs over time.
+
+How It Works Under the Hood
+
+• Machine learning (ML): Algorithms learn patterns from examples and data rather than relying solely on hard-coded rules.
+• Deep learning: Uses multi-layered neural networks to handle complex data like images, audio, and text.
+• Generative AI & AI agents: Models create new text, images, code, or media from prompts, while AI agents can take multi-step actions toward a goal.
+
+Common Everyday Examples
+
+• Email spam filters that spot suspicious patterns and block unwanted messages.
+• Voice assistants and chat tools that answer questions, summarize text, or draft code.
+• Navigation apps and recommendations that estimate routes or suggest shows and products.
+• Fraud detection and healthcare tools that flag unusual transactions or help analyze medical data.
+
+Related Terms & Synonyms
+
+• Machine learning and deep learning (specific technical approaches inside AI, often loosely used in conversation).
+• Narrow AI (or weak AI) for systems built for specific tasks, versus artificial general intelligence (AGI), a theoretical broader human-level capability.
+You can dig deeper into core concepts and examples with IBM's Artificial Intelligence guide, Google Cloud's AI overview, or GeeksforGeeks' What is Artificial Intelligence.
+If you tell me your familiarity level (complete beginner, casual user, or technical) and what you want to focus on (everyday tools, how models learn, or career/business uses), I can tailor a deeper breakdown for you.
