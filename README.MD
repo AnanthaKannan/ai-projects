@@ -15,6 +15,28 @@ python chatbot.py
 
 https://aistudio.google.com/app/api-keys
 
+## Image analysis with SmolVLM2
+
+The separate `huggiefface` project analyzes images locally with Hugging Face's
+`SmolVLM2-256M-Video-Instruct` model. On first run, the model is downloaded
+from Hugging Face and cached on your machine. If no image path is supplied,
+the analyzer uses `huggiefface/default.jpg`.
+
+```bash
+source chatbot_env/bin/activate
+python -m pip install -r huggiefface/requirements.txt
+python huggiefface/image_analyzer.py path/to/image.jpg
+```
+
+Ask a specific question about an image with `--prompt`:
+
+```bash
+python huggiefface/image_analyzer.py path/to/image.jpg --prompt "What text is visible?"
+```
+
+The model runs on CUDA when available and otherwise on CPU. Its answers may be
+inaccurate; verify important details.
+
 
 
 ------------------------------------ Prject Planning ----------------------
